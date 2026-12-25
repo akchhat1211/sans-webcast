@@ -4,7 +4,7 @@ These are the Codes from the 10-part SANS webcast series presented by Jonathan R
  
 ## Series index
  
-Currently on Part 4. Code is added as each part is completed.
+Code is added as each part is completed.
  
 | Part | Topics | Webcast | Status |
 |------|--------|---------|--------|
