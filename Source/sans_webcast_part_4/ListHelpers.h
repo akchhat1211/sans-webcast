@@ -116,3 +116,25 @@ InsertTailList(
 	ListHead->Blink = Entry;
 	return;
 }
+
+/// <summary>
+/// The InsertHeadList routine inserts an entry at the head of a doubly linked list of LIST_ENTRY structures
+/// </summary>
+/// <param name="ListHead">Pointer to the LIST_ENTRY structure that represents the head of the list</param>
+/// <param name="Entry">Pointer to a LIST_ENTRY structure that represents the entry to be inserted into the list</param>
+FORCEINLINE
+VOID
+InsertHeadList(
+    _Inout_ PLIST_ENTRY ListHead,
+    _Inout_ PLIST_ENTRY Entry
+)
+{
+    PLIST_ENTRY Flink;
+
+    Flink = ListHead->Flink;
+    Entry->Flink = Flink;
+    Entry->Blink = ListHead;
+    Flink->Blink = Entry;
+    ListHead->Flink = Entry;
+    return;
+}
